@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · bommi</title>
+<meta name="description" content="Have a question or something isn't working? Here's how to fix it, and if not, write to us.">
+<style>
+  :root {
+    --tinta: #1a1a1a;
+    --suave: #4a4a4f;
+    --tenue: #8a8a8f;
+    --borde: #e6e6e9;
+    --coral: #ff5a3c;
+    --naranja: #ff9f2e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 80px;
+    background: #fff;
+    color: var(--tinta);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  header { padding: 48px 0 8px; }
+  .marca {
+    font-size: 30px; font-weight: 800; letter-spacing: -0.5px;
+    background: linear-gradient(100deg, var(--coral), var(--naranja));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    text-decoration: none; display: inline-block;
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 18px 0 10px; letter-spacing: -0.5px; }
+  .entrada { color: var(--suave); font-size: 17px; margin: 0 0 6px; }
+  .fecha { color: var(--tenue); font-size: 14px; margin: 14px 0 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 8px; }
+  nav a {
+    color: var(--suave); text-decoration: none; font-size: 14px; font-weight: 600;
+    padding: 7px 14px; border: 1px solid var(--borde); border-radius: 999px;
+  }
+  nav a[aria-current="page"] { color: #fff; background: var(--tinta); border-color: var(--tinta); }
+  .idioma { margin-left: auto; }
+  section { padding: 26px 0; border-top: 1px solid var(--borde); }
+  h2 { font-size: 20px; margin: 0 0 14px; letter-spacing: -0.2px; }
+  ul { margin: 0; padding-left: 22px; }
+  li { margin: 0 0 10px; color: var(--suave); }
+  li::marker { color: var(--coral); }
+  a { color: var(--coral); }
+  .cierre { border-top: 1px solid var(--borde); padding-top: 26px; }
+  .cierre p { color: var(--suave); }
+  .gracias {
+    background: #fff8f4; border: 1px solid #ffe2d6;
+    border-radius: 16px; padding: 18px 20px;
+  }
+  .pie { color: var(--tenue); font-size: 14px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --tinta: #f2f2f4; --suave: #c2c2c8; --tenue: #86868b; --borde: #2a2a2e; }
+    body { background: #0f0f10; }
+    nav a[aria-current="page"] { color: #0f0f10; background: var(--tinta); }
+    .gracias { background: #1a1411; border-color: #3a2620; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="marca" href="https://bommiapp.com">bommi</a>
+    <h1>Help</h1>
+    <p class="entrada">Have a question or something isn't working? Here's how to fix it, and if not, write to us.</p>
+    <p class="fecha">Last updated: 2 December 2026</p>
+    <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="guidelines.html">Guidelines</a>
+        <a href="delete-account.html">Delete account</a>
+        <a href="support.html" aria-current="page">Help</a>
+        <a href="../soporte.html" class="idioma">Español</a>
+    </nav>
+  </header>
+
+      <section>
+        <h2><span aria-hidden="true">✉️</span> Write to us</h2>
+        <ul>
+        <li>Our email is <a href="mailto:ayuda@bommiapp.com">ayuda@bommiapp.com</a>. Tell us what happened and, if you can, send us a screenshot.</li>
+        <li>We reply within five business days at most.</li>
+        <li>We will never ask for your password.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span aria-hidden="true">🔑</span> Signing in</h2>
+        <ul>
+        <li>You can sign in with your email or with your Apple account.</li>
+        <li>If you forgot your password, tap “Forgot your password?” on the sign-in screen and we'll email you a link to change it. Check your spam folder too.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span aria-hidden="true">🚩</span> If someone bothers you</h2>
+        <ul>
+        <li>From their profile or the chat, tap the three dots and choose “Report”. Reporting also blocks that person.</li>
+        <li>Our team reviews every report.</li>
+        <li>If you are in danger, call your local police first.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span aria-hidden="true">💎</span> Bommi Premium</h2>
+        <ul>
+        <li>Premium is an optional auto-renewing subscription. Cancel anytime in iPhone Settings → your name → Subscriptions.</li>
+        <li>If you changed phones, tap “Restore purchases” in the Premium tab.</li>
+        <li>Charges and refunds are handled by Apple. You can request a refund at reportaproblem.apple.com.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span aria-hidden="true">🗑️</span> Delete your account</h2>
+        <ul>
+        <li>In the app: Settings → “Delete my account”. It's deleted right away.</li>
+        <li>If you no longer have the app, write to us at <a href="mailto:ayuda@bommiapp.com">ayuda@bommiapp.com</a>.</li>
+        </ul>
+      </section>
+
+  <div class="cierre">
+      <p>If you can't find what you're looking for, write to us at <a href="mailto:ayuda@bommiapp.com">ayuda@bommiapp.com</a>.</p>
+      <p class="pie">Responsible: Melany María Trujillo Rivera · Costa Rica · <a href="mailto:ayuda@bommiapp.com">ayuda@bommiapp.com</a></p>
+  </div>
+</main>
+</body>
+</html>
